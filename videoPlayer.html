@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Player</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="video-player-container">
+        <h1 id="videoTitle">Video Title</h1>
+        <video id="videoPlayer" controls autoplay>
+            <source id="videoSource" src="" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <p id="videoDescription" class="video-info">Description will appear here.</p>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button id="editBtn">Edit</button>
+            <button id="deleteBtn">Delete</button>
+            <a href="index.html" class="go-back-btn">Go Back to Home</a>
+        </div>
+
+        <!-- Edit Modal -->
+        <div id="editModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeEditModal()">&times;</span>
+                <h2>Edit Movie</h2>
+                <form id="editForm">
+                    <label for="editName">Name:</label>
+                    <input type="text" id="editName" required>
+
+                    <label for="editDescription">Description:</label>
+                    <textarea id="editDescription" required></textarea>
+
+                    <button type="submit">Update</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="videoPlayer.js"></script>
+</body>
+</html>

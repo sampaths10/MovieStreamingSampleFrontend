@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Video Gallery</h1>
+
+        <!-- Video Upload Form -->
+        <div class="upload-form">
+            <h2>Upload Video and Thumbnail</h2>
+            <form id="uploadForm" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label for="videoName">Video Name</label>
+                    <input type="text" id="name" name="videoName" required>
+                </div>
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <input type="text" id="description" name="description" required>
+                </div>
+                <div class="form-group">
+                    <label for="video">Select Video File</label>
+                    <input type="file" id="video" name="video" accept="video/*" required>
+                </div>
+                <div class="form-group">
+                    <label for="image">Select Image File (Thumbnail)</label>
+                    <input type="file" id="image" name="image" accept="image/*" required>
+                </div>
+                <button type="submit">Upload</button>
+            </form>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loadingSpinner" style="display: none; text-align: center;">
+            <p>Loading...</p>
+        </div>
+
+        <!-- Video Gallery -->
+        <div class="video-gallery" id="videoGallery">
+            <!-- Video Cards will be inserted here dynamically -->
+        </div>
+    </div>
+    
+    <!-- Edit Movie Modal -->
+<div id="editModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeEditModal()">&times;</span>
+        <h2>Edit Movie</h2>
+        <form id="editForm">
+            <div class="form-group">
+                <label for="editName">Video Name</label>
+                <input type="text" id="editName" name="editName" required>
+            </div>
+            <div class="form-group">
+                <label for="editDescription">Description</label>
+                <input type="text" id="editDescription" name="editDescription" required>
+            </div>
+            <button type="submit">Save Changes</button>
+        </form>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
